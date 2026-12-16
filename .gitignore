@@ -1,0 +1,29 @@
+# Rapports produits par le script
+*.html
+*.csv
+
+# Journaux et transcriptions PowerShell
+*.log
+PowerShell_transcript*.txt
+
+# Resultats de tests et d'analyse
+TestResults/
+testResults.xml
+coverage.xml
+
+# Modules telecharges localement
+Modules/
+output/
+
+# Fichiers de secrets eventuels
+*.pfx
+*.cer
+*.key
+.env
+
+# Fichiers d'editeur et de systeme
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
